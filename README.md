@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="96" height="96" alt="secondopinion logo: two speech bubbles, a cross and a tick">
+
 # secondopinion
 
 **A second opinion on antivirus detections.** "8/70 on VirusTotal" can be eight independent
